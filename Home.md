@@ -25,3 +25,4 @@
 
 * [[기본 class]]
 * [[input & output]]
+* [[label]]
