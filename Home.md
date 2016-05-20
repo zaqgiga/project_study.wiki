@@ -26,3 +26,4 @@
 ## HTML
 
 * [[기본 class]]
+* [[input]]
