@@ -32,3 +32,4 @@
 * [[image]]
 * [[select]]
 * [[longdesc]]
+* [[inline]]
