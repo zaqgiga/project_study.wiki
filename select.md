@@ -1,0 +1,37 @@
+#select
+````
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>추가입력사항</title>
+</head>
+<body>
+
+	<p><button type="button">버튼</button></p>
+	<p><button type="submit">버튼</button></p>
+
+	<select>    ※ 선택바가 생기면서 클릭하면 밑으로 창이 내려온다.
+		<option value="서울">서울</option>
+		<option value="대전">대전</option>
+		<option value="대구">대구</option>
+		<option value="부산">부산</option>
+		<option value="인천">인천</option>
+	</select> <br>
+	<form>
+	<label for="same">자기소개서</label> <br/>
+	<textarea name="" id="same" cols="30" rows="8"></textarea>  ※  textarea - 사용자가 직접 쓸수있는 창이생김
+	<button>자기소개서</button>
+	<input type="reset" value="리셋">
+	</form>
+
+
+
+
+
+</body>
+</html>
+````
+
+***
+
