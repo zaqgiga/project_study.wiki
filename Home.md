@@ -30,3 +30,4 @@
 * [[label]]
 * [[link]]
 * [[image]]
+* [[select]]
