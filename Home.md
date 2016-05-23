@@ -26,4 +26,5 @@
 
 * [[기본 class]]
 * [[input & output]]
+* [[table]]
 * [[label]]
