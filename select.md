@@ -20,7 +20,8 @@
 	</select> <br>
 	<form>
 	<label for="same">자기소개서</label> <br/>
-	<textarea name="" id="same" cols="30" rows="8"></textarea>  ※  textarea - 사용자가 직접 쓸수있는 창이생김
+	<textarea name="" id="same" cols="30" rows="8"></textarea>
+  * textarea - 사용자가 직접 쓸수있는 창이생김
 	<button>자기소개서</button>
 	<input type="reset" value="리셋">
 	</form>
