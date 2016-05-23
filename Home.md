@@ -29,3 +29,4 @@
 * [[table]]
 * [[label]]
 * [[link]]
+* [[image]]
